@@ -1,2 +1,4 @@
 # repaso-algoritmia2
-repaso algortimia
+Angie Carolina Ibarra Gutierrez
+Celula: odin 
+Clan: Ubuntu
