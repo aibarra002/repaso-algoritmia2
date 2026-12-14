@@ -2,22 +2,23 @@
 Angie Carolina Ibarra Gutierrez
 Celula: odin 
 Clan: Ubuntu
-Tecnologías utilizadas
-JavaScript: lenguaje de programación utilizado para desarrollar los retos.
-Node.js: entorno de ejecución para ejecutar los archivos JavaScript desde la terminal.
-Git y GitHub: herramientas para el control de versiones y almacenamiento del proyecto.
-Estructura del proyecto
-Los ejercicios están organizados de acuerdo a su número de reto.
+# Repaso de Algoritmia 2 · Fundamentos de JavaScript
 
-Reto	Sesión	Tema	Semana
-01	S4	Variables, tipos y operadores	Semana 1
-02	S5	Decisiones y ciclos	Semana 1
-03	S6	Funciones y errores	Semana 1
-04	S7	Objetos	Semana 2
-05	S8	Arreglos con ciclos	Semana 2
-06	S9	Métodos de arreglo	Semana 2
-07	S10	Clases e instancias	Semana 3
-Requisitos
+Repositorio de práctica con 7 retos progresivos enfocados en la lógica de programación, estructuras de datos y programación orientada a objetos en JavaScript (Node.js), aplicados a la gestión del inventario y caja registradora de una papelería.
+
+## Estructura del Proyecto
+
+```text
+repaso-algoritmia2/
+├── retos/
+│   ├── reto1.js    # Variables, tipos de datos, operadores y template literals
+│   ├── reto2.js    # Condicionales (if/else, ternario) y ciclos (for, break)
+│   ├── reto3.js    # Funciones, funciones flecha y manejo de errores (try/catch)
+│   ├── reto4.js    # Objetos literales, métodos, this, for...in y referencia vs. copia
+│   ├── reto5.js    # Arreglos con ciclos manuales (for, for...of) y búsqueda/filtrado
+│   ├── reto6.js    # Métodos de arreglos (filter, map, find, some, reduce, sort)
+│   └── reto7.js    # Programación Orientada a Objetos (clases, constructor, instancias)
+└── README.md
 Para ejecutar los ejercicios necesitas:
 
 Tener instalado Node.js.
